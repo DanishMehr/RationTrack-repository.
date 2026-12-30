@@ -11,6 +11,7 @@ A mobile-responsive, browser-based FPS monitoring dashboard for TSO D.K. Marg.
 - Premium responsive interface, dark/light theme control, section navigation and table search.
 - Duplicate beneficiary-ID and transaction-row detection, with a review list for transaction IDs absent from the selected beneficiary register.
 - Print-friendly operational summary for filing or review.
+- Persistent monthly FPS performance history stored locally as aggregate counts only, with CSV export and local history deletion.
 - Duplicate beneficiary-ID detection and a session-only import audit log.
 
 ## Data and operational limitations
