@@ -44,7 +44,7 @@ function clearDashboard(){['total','done','pending','coverage','pct'].forEach(id
 const HISTORY_KEY='rationtrack_monthly_aggregate_v1';
 function readHistory(){try{const v=JSON.parse(localStorage.getItem(HISTORY_KEY)||'[]');return Array.isArray(v)?v:[]}catch(e){return[]}}
 function saveMonthlyHistory(r){
- const month=$('month').value;if(!/^\\d{4}-\\d{2}$/.test(month)){ $('fileStatus').textContent='Select a valid distribution month before saving historical performance.';return;}
+ const month=$('month').value;if(!/^\d{4}-\d{2}$/.test(month)){ $('fileStatus').textContent='Select a valid distribution month before saving historical performance.';return;}
  const shop=shops.find(x=>x[0]===selectedShop);const total=r.beneficiaries.length,done=r.completed.length,pending=r.pending.length;
  const rows=readHistory().filter(x=>!(x.shopId===selectedShop&&x.month===month));
  rows.push({shopId:selectedShop,shopName:shop[1],month,total,done,pending,coverage:total?Number((done/total*100).toFixed(2)):0,savedAt:new Date().toISOString()});
