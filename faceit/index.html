@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102b46">
+<title>FPS Face Authentication Companion | Danish Mehr</title>
+<style>
+:root{--navy:#102b46;--blue:#2563eb;--ink:#172536;--muted:#64748b;--line:#dbe4ee;--bg:#f3f6fb;--card:#fff;--green:#087b55;--amber:#9a6500;--red:#b42318}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0,#dce9ff,transparent 32%),var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,Segoe UI,Arial,sans-serif}
+header{background:linear-gradient(115deg,#0c223a,#17466c);color:white;padding:22px max(18px,calc((100% - 1050px)/2));display:flex;justify-content:space-between;align-items:center;gap:16px}
+h1{font-size:21px;margin:0;letter-spacing:-.03em}header p{margin:4px 0 0;color:#c9d8e8;font-size:12px}.brand{display:flex;gap:12px;align-items:center}.mark{height:42px;width:42px;border-radius:13px;background:linear-gradient(145deg,#a9c8ff,#4f7fe4);display:grid;place-items:center;color:#102b46;font-weight:900}
+main{max-width:1050px;margin:24px auto;padding:0 16px}.notice{background:#fff7e6;border:1px solid #efd39b;color:#704b0a;border-radius:12px;padding:13px 15px;margin-bottom:16px;font-size:13px}
+.grid{display:grid;grid-template-columns:1.05fr .95fr;gap:16px}.card{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:19px;box-shadow:0 12px 30px #102b4610;margin-bottom:16px}.eyebrow{font-size:10px;font-weight:850;letter-spacing:.14em;color:#5272b8}.card h2{font-size:18px;margin:5px 0 4px;letter-spacing:-.03em}.muted{color:var(--muted);font-size:13px}.steps{display:grid;gap:9px;margin-top:15px}.step{display:flex;align-items:center;gap:11px;padding:11px;border:1px solid var(--line);border-radius:11px;background:#fbfcff}.num{width:28px;height:28px;border-radius:9px;background:#eaf0ff;color:#3159b7;display:grid;place-items:center;font-weight:800;font-size:12px;flex:none}.step b{display:block;font-size:13px}.step small{color:var(--muted)}
+button{border:0;border-radius:10px;background:var(--blue);color:white;padding:11px 15px;font:inherit;font-weight:700;cursor:pointer}button.secondary{background:#eaf0f6;color:#29435e;border:1px solid #d8e2ed}button.danger{background:#fff0ee;color:#a12b24;border:1px solid #f2c9c5}button:disabled{opacity:.5;cursor:not-allowed}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}
+.status{display:flex;align-items:center;gap:9px;padding:11px 12px;border-radius:10px;background:#f1f5f9;border:1px solid var(--line);font-size:13px}.dot{width:9px;height:9px;border-radius:50%;background:#94a3b8}.status strong{display:block}.status small{color:var(--muted)}
+.camera{background:#0b1624;border-radius:13px;min-height:260px;display:grid;place-items:center;overflow:hidden;position:relative;margin-top:12px}video{width:100%;height:100%;min-height:260px;object-fit:cover;display:none}.camera-placeholder{color:#c7d2e1;text-align:center;padding:24px}.camera-placeholder .face{font-size:42px;display:block;margin-bottom:8px}.camera-tag{position:absolute;bottom:10px;left:10px;background:#0009;color:#fff;border-radius:7px;padding:5px 8px;font-size:10px}
+fieldset{border:0;padding:0;margin:0}label{display:block;font-size:12px;font-weight:700;margin:12px 0 6px}input,select{width:100%;border:1px solid #ccd7e3;border-radius:9px;padding:11px;background:white;font:inherit}
+hr{border:0;border-top:1px solid var(--line);margin:16px 0}.foot{font-size:12px;color:var(--muted);padding:10px 2px 28px}.signature{font:900 24px Georgia,serif;letter-spacing:.16em;color:#315987;text-shadow:0 2px 0 #a9bdd8,0 4px 7px #102b4630}
+.log{display:grid;gap:8px}.logrow{border:1px solid var(--line);border-radius:9px;padding:10px 12px;font-size:12px}.logrow b{display:block}.pill{font-size:10px;border:1px solid #e4c98e;background:#fff7e6;color:#805600;border-radius:20px;padding:4px 8px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}header{align-items:flex-start;flex-direction:column}.card{padding:15px}}
+</style></head>
+<body>
+<header><div class="brand"><div class="mark">FA</div><div><h1>FPS Face Authentication Companion</h1><p>Dealer workflow prototype · Jammu & Kashmir</p></div></div><span class="pill">DEMO · NOT CONNECTED TO GOVERNMENT SYSTEMS</span></header>
+<main>
+<div class="notice"><b>Integration limitation:</b> This is a functional interface prototype only. It cannot authenticate a dealer or beneficiary, connect to the ePoS terminal, or update ration-card records. Those operations require the authorised NIC/DFPD FaceIT SDK/API and POS integration. No Aadhaar number, face image, or biometric template is requested or stored here.</div>
+<div class="grid">
+<section>
+<div class="card"><div class="eyebrow">WORKFLOW OBSERVED FROM YOUR POS</div><h2>Dealer authentication sequence</h2><p class="muted">The sequence below reflects the process you described and the POS photographs you supplied.</p>
+<div class="steps">
+<div class="step"><span class="num">01</span><div><b>Select dealer name on POS</b><small>Dealer identity is selected on the ePoS terminal.</small></div></div>
+<div class="step"><span class="num">02</span><div><b>Select Face Authentication</b><small>POS requests the face-authentication flow.</small></div></div>
+<div class="step"><span class="num">03</span><div><b>Open FaceIT</b><small>Official mobile application performs the authorised process.</small></div></div>
+<div class="step"><span class="num">04</span><div><b>Complete facial authentication</b><small>Government authentication service returns its response.</small></div></div>
+<div class="step"><span class="num">05</span><div><b>POS dealer session is established</b><small>Successful response is accepted by the POS.</small></div></div>
+</div></div>
+<div class="card"><div class="eyebrow">DEVICE CONNECTION</div><h2>POS integration status</h2><div class="status" style="margin-top:12px"><span class="dot"></span><div><strong>Not connected</strong><small>No documented POS communication interface is configured.</small></div></div><p class="muted">The POS terminal shown in your photographs has an IMPDS interface, Aadhaar Services, and a touchscreen/keypad. Its manufacturer, model, operating system, and supported integration protocol have not yet been established.</p></div>
+</section>
+<section>
+<div class="card"><div class="eyebrow">CAMERA HARDWARE CHECK</div><h2>Camera preview</h2><p class="muted">This checks whether the browser can access a camera. It does not perform facial recognition or Aadhaar authentication.</p>
+<div class="camera"><video id="video" autoplay muted playsinline></video><div class="camera-placeholder" id="placeholder"><span class="face">◉</span><b>Camera preview is off</b><p class="muted">Start preview to check camera availability.</p></div><span class="camera-tag">LOCAL PREVIEW ONLY · NO IMAGE SAVED</span></div>
+<div class="actions"><button id="start">Start camera preview</button><button id="stop" class="secondary" disabled>Stop preview</button></div><p class="muted" id="cameraStatus" aria-live="polite">Camera permission has not been requested.</p>
+<hr><div class="eyebrow">AUTHENTICATION GATEWAY</div><h2>Government service connection</h2><div class="status" style="margin-top:12px"><span class="dot"></span><div><strong>Authorised API/SDK not configured</strong><small>Real authentication is unavailable in this prototype.</small></div></div><div class="actions"><button disabled title="Requires authorised NIC/DFPD integration">Authenticate dealer</button><button disabled class="secondary" title="Requires authorised NIC/DFPD integration">Return result to POS</button></div></div>
+<div class="card"><div class="eyebrow">SESSION AUDIT</div><h2>Local diagnostic log</h2><p class="muted">Records only camera-preview events in this open page. No beneficiary information is collected.</p><div class="log" id="log"><div class="logrow">Prototype opened. Government and POS connections are inactive.</div></div></div>
+</section>
+</div>
+<div class="foot"><span class="signature">DANISH MEHR</span><p>Independent prototype. Not affiliated with NIC, DFPD, UIDAI, IMPDS, or the Government of Jammu & Kashmir. Do not use this prototype for ration distribution or official authentication.</p></div>
+</main>
+<script>
+const video=document.getElementById('video'),placeholder=document.getElementById('placeholder'),start=document.getElementById('start'),stop=document.getElementById('stop'),status=document.getElementById('cameraStatus'),log=document.getElementById('log');let stream=null;
+function eventLog(message){const row=document.createElement('div');row.className='logrow';const b=document.createElement('b');b.textContent=new Date().toLocaleTimeString()+' — '+message;row.appendChild(b);log.prepend(row)}
+start.addEventListener('click',async()=>{if(!navigator.mediaDevices?.getUserMedia){status.textContent='Camera access is unavailable. Open this page over HTTPS in a supported browser.';return}try{stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:'user'},audio:false});video.srcObject=stream;video.style.display='block';placeholder.style.display='none';start.disabled=true;stop.disabled=false;status.textContent='Camera preview active locally. No frames are captured, uploaded, or retained.';eventLog('Camera preview started locally.')}catch(e){status.textContent='Camera access was not granted or no camera is available: '+e.message;eventLog('Camera preview could not start.')}})
+function stopCamera(){if(stream){stream.getTracks().forEach(t=>t.stop());stream=null}video.srcObject=null;video.style.display='none';placeholder.style.display='block';start.disabled=false;stop.disabled=true;status.textContent='Camera preview stopped.';eventLog('Camera preview stopped.')}
+stop.addEventListener('click',stopCamera);window.addEventListener('pagehide',()=>{if(stream)stream.getTracks().forEach(t=>t.stop())});
+</script></body></html>
